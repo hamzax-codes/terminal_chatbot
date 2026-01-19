@@ -1,8 +1,8 @@
 import google.generativeai as genai
 import sys
 
-genai.configure(api_key= "AIzaSyC3UcMcATCcD0om67xgOG8AgaMod67CuAo")
-model = genai.GenerativeModel(model_name="models/gemini-1.5-flash")
+genai.configure(api_key= "Enter your gemini api key")
+model = genai.GenerativeModel(model_name="models/gemini-1.5-flash")#you can change model
 
 
 
